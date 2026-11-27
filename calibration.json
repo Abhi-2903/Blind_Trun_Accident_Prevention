@@ -1,15 +1,15 @@
 {
-  "meters_per_pixel": 0.027837640457870346,
-  "real_distance_m": 1.8,
-  "pixel_distance": 64.66065264130884,
+  "meters_per_pixel": 0.012265348742467205,
+  "real_distance_m": 3.0,
+  "pixel_distance": 244.59149617270018,
   "points": [
     [
-      785,
-      231
+      810,
+      298
     ],
     [
-      840,
-      197
+      1054,
+      281
     ]
   ],
   "frame_used": 80

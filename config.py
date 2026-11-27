@@ -54,6 +54,15 @@ MAX_PAIR_DISTANCE_M = 80      # isse door ki jodi ignore
 DANGER_CONFIRM_FRAMES = 3     # DANGER itne frame lagatar aaye tabhi dikhao
 VEHICLE_SIZE_M = 4.5          # do gaadiyon ki aadhi-aadhi lambai ka jod (centers ki doori se gap nikalne ke liye)
 
+# ---------- Alerts (IoT) ----------
+ZONE_ID = "BT1"
+ALERT_LOG = os.path.join(BASE_DIR, "output", "alerts.jsonl")
+ALERT_JSON = os.path.join(BASE_DIR, "output", "alerts.json")
+MQTT_ENABLED = False          # True karne par MQTT par bhi bhejega (pip install paho-mqtt)
+MQTT_HOST = "localhost"
+MQTT_PORT = 1883
+MQTT_TOPIC = "blindturn/BT1/alert"     # har gaadi ke liye: blindturn/BT1/alert/vehicle/<id>
+
 # ---------- Calibration auto-load ----------
 if os.path.exists(CALIBRATION_FILE):
     try:

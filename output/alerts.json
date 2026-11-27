@@ -1,0 +1,1064 @@
+{
+  "zone": "BT1",
+  "total_events": 20,
+  "events": [
+    {
+      "zone": "BT1",
+      "frame": 64,
+      "time_s": 2.67,
+      "level": "CAUTION",
+      "ttc_s": 1.6,
+      "gap_m": 10.2,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 33,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "SAFE AREA"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 30,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.6,
+          "gap_m": 10.2
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 30,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 33,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "SAFE AREA"
+          },
+          "ttc_s": 1.6,
+          "gap_m": 10.2
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 65,
+      "time_s": 2.71,
+      "level": "SAFE",
+      "ttc_s": null,
+      "gap_m": null,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "SAFE",
+          "level_code": 0,
+          "advice": "All clear.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 31,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "SAFE AREA"
+          }
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "SAFE",
+          "level_code": 0,
+          "advice": "All clear."
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 66,
+      "time_s": 2.75,
+      "level": "CAUTION",
+      "ttc_s": 1.5,
+      "gap_m": 9.7,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 31,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 29,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.5,
+          "gap_m": 9.7
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 29,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 31,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.5,
+          "gap_m": 9.7
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 68,
+      "time_s": 2.83,
+      "level": "DANGER",
+      "ttc_s": 1.6,
+      "gap_m": 9.2,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 28,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 27,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.6,
+          "gap_m": 9.2
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 27,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 28,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.6,
+          "gap_m": 9.2
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 73,
+      "time_s": 3.04,
+      "level": "DANGER",
+      "ttc_s": 1.2,
+      "gap_m": 8.0,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 22,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 21,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 8.0
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 21,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 22,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 8.0
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 78,
+      "time_s": 3.25,
+      "level": "DANGER",
+      "ttc_s": 1.0,
+      "gap_m": 6.7,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 22,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 20,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 6.7
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 20,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 22,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 6.7
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 83,
+      "time_s": 3.46,
+      "level": "DANGER",
+      "ttc_s": 1.2,
+      "gap_m": 5.8,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 16,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 16,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 5.8
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 16,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 16,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 5.8
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 88,
+      "time_s": 3.67,
+      "level": "DANGER",
+      "ttc_s": 1.2,
+      "gap_m": 4.9,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 12,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 12,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 4.9
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 12,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 12,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.2,
+          "gap_m": 4.9
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 93,
+      "time_s": 3.88,
+      "level": "DANGER",
+      "ttc_s": 1.0,
+      "gap_m": 4.1,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 11,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 11,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 4.1
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 11,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "APPROACHING"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 11,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 4.1
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 98,
+      "time_s": 4.08,
+      "level": "DANGER",
+      "ttc_s": 1.0,
+      "gap_m": 3.5,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 3.5
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 1.0,
+          "gap_m": 3.5
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 103,
+      "time_s": 4.29,
+      "level": "DANGER",
+      "ttc_s": 0.8,
+      "gap_m": 2.8,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.8,
+          "gap_m": 2.8
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.8,
+          "gap_m": 2.8
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 108,
+      "time_s": 4.5,
+      "level": "DANGER",
+      "ttc_s": 0.6,
+      "gap_m": 2.0,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.6,
+          "gap_m": 2.0
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.6,
+          "gap_m": 2.0
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 113,
+      "time_s": 4.71,
+      "level": "DANGER",
+      "ttc_s": 0.4,
+      "gap_m": 1.3,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN-RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.4,
+          "gap_m": 1.3
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN-RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.4,
+          "gap_m": 1.3
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 118,
+      "time_s": 4.92,
+      "level": "DANGER",
+      "ttc_s": 0.2,
+      "gap_m": 0.6,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 6,
+            "direction": "DOWN-RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.2,
+          "gap_m": 0.6
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 6,
+            "direction": "DOWN-RIGHT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.2,
+          "gap_m": 0.6
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 123,
+      "time_s": 5.12,
+      "level": "DANGER",
+      "ttc_s": 0.0,
+      "gap_m": 0.0,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "DOWN",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "DOWN",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 128,
+      "time_s": 5.33,
+      "level": "DANGER",
+      "ttc_s": 0.0,
+      "gap_m": 0.0,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 133,
+      "time_s": 5.54,
+      "level": "DANGER",
+      "ttc_s": 0.0,
+      "gap_m": 0.0,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN-LEFT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "DANGER",
+          "level_code": 2,
+          "advice": "COLLISION RISK! Slow down and stop immediately.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN-LEFT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          },
+          "other_vehicle": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 9,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          },
+          "ttc_s": 0.0,
+          "gap_m": 0.0
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 137,
+      "time_s": 5.71,
+      "level": "CAUTION",
+      "ttc_s": null,
+      "gap_m": null,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 7,
+            "direction": "RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          }
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "DOWN-LEFT",
+            "side": "A",
+            "zone_state": "INSIDE"
+          }
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 161,
+      "time_s": 6.71,
+      "level": "CAUTION",
+      "ttc_s": null,
+      "gap_m": null,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "CAUTION",
+          "level_code": 1,
+          "advice": "Blind turn ahead. Slow down, a vehicle may be coming from the other side.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 8,
+            "direction": "UP-RIGHT",
+            "side": "B",
+            "zone_state": "INSIDE"
+          }
+        }
+      ]
+    },
+    {
+      "zone": "BT1",
+      "frame": 183,
+      "time_s": 7.62,
+      "level": "SAFE",
+      "ttc_s": null,
+      "gap_m": null,
+      "messages": [
+        {
+          "to_vehicle_id": 1,
+          "level": "SAFE",
+          "level_code": 0,
+          "advice": "All clear.",
+          "you": {
+            "id": 1,
+            "type": "car",
+            "speed_kmh": 6,
+            "direction": "UP",
+            "side": "B",
+            "zone_state": "LEAVING"
+          }
+        },
+        {
+          "to_vehicle_id": 2,
+          "level": "SAFE",
+          "level_code": 0,
+          "advice": "All clear.",
+          "you": {
+            "id": 2,
+            "type": "car",
+            "speed_kmh": 27,
+            "direction": "LEFT",
+            "side": "A",
+            "zone_state": "SAFE AREA"
+          }
+        }
+      ]
+    }
+  ]
+}

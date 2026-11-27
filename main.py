@@ -9,6 +9,7 @@ from speed_estimator import SpeedEstimator
 from direction import estimate_direction
 from roi import BlindTurnROI, STATE_COLORS, INSIDE
 from collision_detector import CollisionDetector, draw_collision
+from alerts import AlertPublisher            
 from homography import GroundMapper
 
 
@@ -214,6 +215,7 @@ def main():
     roi = BlindTurnROI()
 
     collision = CollisionDetector()
+    alerts = AlertPublisher(fps)   
 
     if not roi.enabled:
         print(
@@ -270,6 +272,7 @@ def main():
         # 3. Collision risk
 
         risk = collision.analyze(tracks)
+        alerts.update(frame_number, tracks, risk)
 
         if risk["changed"]:
 
@@ -374,6 +377,7 @@ def main():
     cap.release()
 
     writer.release()
+    alerts.close()   
 
     cv2.destroyAllWindows()
 
